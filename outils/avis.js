@@ -7,7 +7,7 @@
 const fs = require("fs");
 const path = require("path");
 
-const PAGES = ["clavier", "souris", "ecran", "casque", "webcam", "hub", "accessoires"];
+const PAGES = ["clavier", "souris", "ecran", "casque", "webcam", "hub", "mobilier", "accessoires"];
 
 const bloc = (page) => `<section class="avis" data-page="${page}" hidden>
   <div class="wrap-avis">

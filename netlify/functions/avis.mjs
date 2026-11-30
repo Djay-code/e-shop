@@ -17,7 +17,7 @@
 import { getStore } from "@netlify/blobs";
 import { createHash, randomUUID, timingSafeEqual } from "node:crypto";
 
-const PAGES = ["clavier", "souris", "ecran", "casque", "webcam", "hub", "accessoires"];
+const PAGES = ["clavier", "souris", "ecran", "casque", "webcam", "hub", "mobilier", "accessoires"];
 const TAILLE_MAX = 3000;     // octets par envoi
 const ATTENTE_MAX = 200;     // avis en attente au maximum
 const PUBLIES_MAX = 100;     // avis affichés par guide

@@ -14,7 +14,7 @@ const ROOT = path.resolve(__dirname, "..");
 const SITE = "https://bureau-malin.netlify.app";
 const SRC = path.join(ROOT, "_source");
 const META = JSON.parse(fs.readFileSync(path.join(SRC, "pages.json"), "utf8"));
-const VIEWS = ["accueil", "clavier", "webcam", "ecran", "souris", "casque", "hub", "accessoires", "handicap", "transparence"];
+const VIEWS = ["accueil", "clavier", "webcam", "ecran", "souris", "casque", "hub", "mobilier", "accessoires", "handicap", "transparence"];
 const EXTRA = ["mentions-legales", "cgv"];
 const url = (v) => (v === "accueil" ? "/" : "/" + v + "/");
 

@@ -1,6 +1,6 @@
 // Script commun à toutes les pages générées de Bureau Malin
 (function(){
-  var VIEWS=["clavier","webcam","ecran","souris","casque","hub","accessoires","handicap","transparence"];
+  var VIEWS=["clavier","webcam","ecran","souris","casque","hub","mobilier","accessoires","handicap","transparence"];
 
   // Anciennes adresses en #clavier, #webcam… : on redirige vers la vraie page
   var h=location.hash.replace("#","");
