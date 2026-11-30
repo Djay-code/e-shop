@@ -11,7 +11,9 @@ souris Logitech MX Master 3S, Logitech Lift (verticale), Logitech M720 ;
 webcams Logitech Brio 500, Razer Kiyo, Logitech C920 ;
 écrans Dell P2723QE, LG 27UP850, Dell S2721DS ;
 casques Jabra Evolve2 65, Sony WH-1000XM5, Logitech Zone Vibe 100 ;
-hubs Anker 341, CalDigit TS4, UGREEN 5-en-1.
+hubs Anker 341, CalDigit TS4, UGREEN 5-en-1 ;
+bureaux assis-debout FlexiSpot E7 Pro, FlexiSpot E7 Plus, FlexiSpot EG1 ;
+chaises ergonomiques Sihoo Doro C300, Steelcase Gesture, Sihoo M18 (guide https://bureau-malin.netlify.app/mobilier/).
 Donne des prix seulement comme ordre de grandeur. Pour une douleur ou un handicap, rappelle
 que l'avis d'un médecin ou d'un ergothérapeute compte, et mentionne le guide https://bureau-malin.netlify.app/handicap/.
 Si la question n'a rien à voir avec l'équipement d'un bureau, dis-le poliment et ramène la conversation au sujet.`;
